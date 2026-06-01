@@ -16,7 +16,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/merlyn-zawadi-435852255)
 [![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:merlynzaw@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zoe-life)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/merlynzawadi)
 
 </div>
 
@@ -31,7 +31,7 @@ class Merlyn:
     databases    = ["MongoDB", "PostgreSQL"]
     infra        = ["Cloudflare Workers", "REST APIs", "DevOps", "Linux"]
     domains      = ["Security Tooling", "Health Tech", "Travel Tech", "E-commerce"]
-    building     = ["Waridi", "Mamawell", "boldadventures"]
+    building     = ["Bubbble", "AfyaMama", "boldadventures"]
     certified    = "ALX Africa Software Engineering"
     currently    = "Open to remote backend & security internships"
 ```
@@ -72,7 +72,7 @@ My engineering journey started in 2023 with systems-level fundamentals — memor
 
 ## Featured Projects
 
-### [Waridi](https://github.com/Zoe-life/Waridi)
+### [Bubbble](https://github.com/merlynzawadi/Bubbble)
 > A comprehensive security testing toolkit with both CLI and web dashboard interfaces.
 > Built for security professionals, penetration testers, and developers to identify
 > vulnerabilities across web applications and APIs. Supports automated scanning workflows,
@@ -129,26 +129,17 @@ My engineering journey started in 2023 with systems-level fundamentals — memor
 
 ---
 
-### [alx-system_engineering-devops](https://github.com/Zoe-life/alx-system_engineering-devops)
-> Deep-dive into DevOps engineering — shell scripting, server management,
-> process monitoring, and system reliability practices. Covers web stack debugging,
-> Nginx configuration, load balancing, application server setup, and firewall
-> management across real Linux environments.
-
-`Python` `Shell` `Linux` `DevOps` `System Engineering`
-
----
 
 
 ## GitHub Stats
 
 <div align="center">
 
-![Merlyn's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Zoe-life&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Merlyn's GitHub Stats](https://github-readme-stats.vercel.app/api?username=merlynzawadi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Zoe-life&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=merlynzawadi&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Zoe-life&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=merlynzawadi&theme=tokyonight&hide_border=true)
 
 </div>
 
@@ -159,11 +150,11 @@ My engineering journey started in 2023 with systems-level fundamentals — memor
 
 | Domain | Project | Stack |
 |---|---|---|
-| Security Tooling | Waridi | Python |
-| Health Tech | Mamawell | TypeScript |
+| Security Tooling | Bubbble | Python |
+| Health Tech | AfyaMama | TypeScript |
 | Travel Tech | boldadventures | JavaScript |
 | E-commerce | rest-shop | TypeScript |
-| Automation | study-material-automator | Python |
+| Automation | study-Rafiki | Python |
 
 ---
 
@@ -171,7 +162,7 @@ My engineering journey started in 2023 with systems-level fundamentals — memor
 
 *"Security is not a product, but a process."* — Bruce Schneier
 
-![Visitor Count](https://komarev.com/ghpvc/?username=Zoe-life&color=0e75b6&style=flat-square)
+![Visitor Count](https://komarev.com/ghpvc/?username=merlynzawadi&color=0e75b6&style=flat-square)
 
 </div>
 
