@@ -30,8 +30,8 @@ class Merlyn:
     stack        = ["TypeScript", "Python", "JavaScript", "C", "Shell"]
     databases    = ["MongoDB", "PostgreSQL"]
     infra        = ["Cloudflare Workers", "REST APIs", "DevOps", "Linux"]
-    domains      = ["Security Tooling", "Health Tech", "Travel Tech", "E-commerce"]
-    building     = ["Bubbble", "AfyaMama", "boldadventures"]
+    domains      = ["Security Tooling", "Travel Tech", "E-commerce"]
+    building     = ["Bubbble", "Rest-shop", "boldadventures"]
     certified    = "ALX Africa Software Engineering"
     currently    = "Open to remote backend & security internships"
 ```
